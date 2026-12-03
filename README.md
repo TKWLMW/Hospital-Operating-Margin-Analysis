@@ -2,7 +2,7 @@
 
 An end to end healthcare financial analytic study evaluating 5700 CMS Hospital Provider Cost Reporting filings across US states and territories. Using Python and SQL, I cleaned revenue and expense statements, designed operating margin, cost to charge ratio, and cost per discharge metrics, and segmented hospitals by profitability and urban/rural status. The finding are presented in an Tableau dashboard with state level margin mapping, urban rural cost benchmarks, and economies of scale modeling. 
 
-**[Live Interactive Tableau Dashboard](https://public.tableau.com:9443/views/USHospitalOperatingMarginCostEfficiencyAnalysis/U_S_HospitalOperatingMarginCostEfficiencyAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[Live Interactive Tableau Dashboard](https://public.tableau.com/app/profile/willis.le6997/viz/USHospitalOperatingMarginCostEfficiencyAnalysis/U_S_HospitalOperatingMarginCostEfficiencyAnalysis)**
 
 ## Tools & Methodology
 * **Python:** Standardized 5,700 CMS Hospital Provider Cost Report records, removed currency strings, filtered zero denominator and reporting outliers, and created three financial KPIs: Operating Margin (%), Cost to Charge Ratio, and Cost per Discharge.
